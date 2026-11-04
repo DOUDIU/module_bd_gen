@@ -1,0 +1,2 @@
+# 已验证 Python 3.14.5 / Matplotlib 3.11.2。
+matplotlib>=3.11.2,<4
